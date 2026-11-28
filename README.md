@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Wendy 👋
 
-<!--
-**kunwei-wang/kunwei-wang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎾 Interests
+- Tennis
+- ITF junior rankings
+- WTA rankings
+- Tournaments by country: schedules, venues and levels
 
-Here are some ideas to get you started:
+## 💻 Go-to Resources
+- ITF official website (junior rankings & calendar)
+- WTA official website (rankings & tournament schedule)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 📚 About me
+- High school student, Grade 10
+- Follow tennis rankings and international events closely
+- Interested in tracking tournament times, locations and tiers around the world
+
+## 📫 Contact
+- Email: wkw101215@qq.com
 -->
